@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="A minimal weather app that gives live updates." />
+  <title>Weather App</title>
+  <link rel="stylesheet" href="raaz_2548325.css" />
+</head>
+<body>
+  <div id="container">
+    <header>
+      <h1 id="date-heading">Friday, October 27th</h1>
+      <div class="subtitle">Today's Overview</div>
+
+      <!-- Search box -->
+      <div class="search-container">
+        <input placeholder="Search city..." id="searchbar" />
+        <button id="searchbtn">🔍</button>
+      </div>
+    </header>
+
+    <!-- Main weather info -->
+    <div id="main-content">
+      <div id="left-section">
+        <div id="city">Sunderland</div>
+        <div class="location-label">Current Location</div>
+        <div id="temperature">Loading...</div>
+        <div id="mainweather">
+          <span>🌥️</span>
+          <span id="weathercondition"></span>
+        </div>
+        <div id="description"></div>
+      </div>
+
+      <div id="right-section">
+        <img id="icon" src="" alt="weather icon" />
+      </div>
+    </div>
+
+    <!-- Extra details -->
+    <div id="current-details">
+      <div class="details-title">Current Details</div>
+      <div id="details">
+        <div class="detail-box">
+          <div class="detail-icon">🌡️</div>
+          <div class="detail-label">Pressure</div>
+          <div class="detail-value" id="pressure-value">-- hPa</div>
+        </div>
+
+        <div class="detail-box">
+          <div class="detail-icon">💧</div>
+          <div class="detail-label">Humidity</div>
+          <div class="detail-value" id="humidity-value">--%</div>
+          <div class="detail-progress">
+            <div class="progress-bar" id="humidity-bar" style="width: 0%"></div>
+          </div>
+        </div>
+
+        <div class="detail-box">
+          <div class="detail-icon">💨</div>
+          <div class="detail-label">Wind Speed</div>
+          <div class="detail-value" id="windspeed-value">-- m/s</div>
+          <div class="extra-info" id="wind-direction">Direction: --°</div>
+        </div>
+
+        <div class="detail-box">
+          <div class="detail-icon">👁️</div>
+          <div class="detail-label">Visibility</div>
+          <div class="detail-value" id="visibility-value">-- km</div>
+          <div class="extra-info">Normal clear view</div>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <p>Copyright © Raaz_2548325</p>
+    </footer>
+  </div>
+
+  <!-- Link JS file -->
+  <script src="raaz_2548325.js"></script>
+</body>
+</html>
